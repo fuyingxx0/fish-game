@@ -1,0 +1,55 @@
+# Project: SDL2_Devcpp
+# Makefile created by Dev-C++ 5.11
+
+CPP      = g++.exe
+CC       = gcc.exe
+WINDRES  = windres.exe
+OBJ      = main.o box.o hitbox.o render.o entity.o player.o enemy.o scene_info.o food.o obstacle.o
+LINKOBJ  = main.o box.o hitbox.o render.o entity.o player.o enemy.o scene_info.o food.o obstacle.o
+LIBS     = -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib" -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc -L"SDL2-2.0.18/x86_64-w64-mingw32/lib" -L"SDL_bgi-2.5.0/bin/Mingw64" -L"SDL2_image-2.0.5/x86_64-w64-mingw32/lib" -L"SDL2_mixer-2.0.4/x86_64-w64-mingw32/lib" -L"SDL2_ttf-2.0.15/x86_64-w64-mingw32/lib" -L"D:/計程/SDL2_Dev - 複製" -lmingw32 -L/mingw64/bin -lSDL_bgi -lSDL2_ttf -lSDL2_mixer -lSDL2_image -lSDL2main -lSDL2
+INCS     = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"SDL2-2.0.18/x86_64-w64-mingw32/include" -I"SDL2-2.0.18/x86_64-w64-mingw32/include/SDL2" -I"SDL_bgi-2.5.0/src" -I"SDL2_image-2.0.5/x86_64-w64-mingw32/include" -I"SDL2_mixer-2.0.4/x86_64-w64-mingw32/include" -I"SDL2_ttf-2.0.15/x86_64-w64-mingw32/include" -I"D:/計程/SDL2_Dev - 複製"
+CXXINCS  = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++" -I"SDL2-2.0.18/x86_64-w64-mingw32/include" -I"SDL2-2.0.18/x86_64-w64-mingw32/include/SDL2" -I"SDL_bgi-2.5.0/src" -I"SDL2_image-2.0.5/x86_64-w64-mingw32/include" -I"SDL2_mixer-2.0.4/x86_64-w64-mingw32/include" -I"SDL2_ttf-2.0.15/x86_64-w64-mingw32/include" -I"D:/計程/SDL2_Dev - 複製"
+BIN      = SDL2_Devcpp.exe
+CXXFLAGS = $(CXXINCS) 
+CFLAGS   = $(INCS) 
+RM       = rm.exe -f
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${RM} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+main.o: main.cpp
+	$(CPP) -c main.cpp -o main.o $(CXXFLAGS)
+
+box.o: box.cpp
+	$(CPP) -c box.cpp -o box.o $(CXXFLAGS)
+
+hitbox.o: hitbox.cpp
+	$(CPP) -c hitbox.cpp -o hitbox.o $(CXXFLAGS)
+
+render.o: render.cpp
+	$(CPP) -c render.cpp -o render.o $(CXXFLAGS)
+
+entity.o: entity.cpp
+	$(CPP) -c entity.cpp -o entity.o $(CXXFLAGS)
+
+player.o: player.cpp
+	$(CPP) -c player.cpp -o player.o $(CXXFLAGS)
+
+enemy.o: enemy.cpp
+	$(CPP) -c enemy.cpp -o enemy.o $(CXXFLAGS)
+
+scene_info.o: scene_info.cpp
+	$(CPP) -c scene_info.cpp -o scene_info.o $(CXXFLAGS)
+
+food.o: food.cpp
+	$(CPP) -c food.cpp -o food.o $(CXXFLAGS)
+
+obstacle.o: obstacle.cpp
+	$(CPP) -c obstacle.cpp -o obstacle.o $(CXXFLAGS)

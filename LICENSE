@@ -1,0 +1,83 @@
+CUSTOM LICENSE FOR UNDERWATER ADVENTURE GAME
+
+Copyright (c) 2022 SYU FU YING
+
+This license applies to the source code and assets of the "Underwater Adventure Game" project.
+
+================================================================================
+SOURCE CODE LICENSE
+================================================================================
+
+The source code files (*.cpp, *.hpp, *.txt, *.md, etc.) are licensed under the following terms:
+
+PERMITTED:
+- Use the source code for any purpose (personal, educational, commercial)
+- Modify and adapt the source code
+- Distribute the source code or modified versions
+- Create derivative works based on the source code
+
+REQUIRED:
+- You MUST include proper attribution to the original author
+- You MUST include a reference to this original project
+- You MUST NOT claim the code as your own original work
+
+ATTRIBUTION REQUIREMENT:
+When using, modifying, or distributing this code, you must include:
+
+```
+Based on code from: SYU FU YING - Underwater Adventure Game
+Original repository: https://github.com/fuyingxx0/fish-game
+
+Example attribution in code:
+```cpp
+/*
+ * Game Engine based on:
+ * Original Author: SYU FU YING
+ * Project: Underwater Adventure Game
+ * Repository: https://github.com/fuyingxx0/fish-game
+ * 
+ * This code has been modified and extended for Fish Game
+ */
+```
+
+================================================================================
+ASSET LICENSE
+================================================================================
+
+The image assets, graphics, and artwork in the `pic/` directory and any other creative works are:
+
+STRICTLY PROHIBITED:
+- Public use or redistribution
+- Commercial use
+- Modification without explicit permission
+- Inclusion in other projects
+- Distribution on other platforms
+
+PERMITTED:
+- Educational review of the code structure
+- Personal study and learning
+- Code analysis and understanding
+
+These assets are the original creative work of the author and are protected by copyright law.
+Any unauthorized use of these assets may result in legal action.
+
+================================================================================
+ENFORCEMENT
+================================================================================
+
+Violation of this license may result in:
+- Legal action for copyright infringement
+- DMCA takedown requests
+- Public exposure of the violation
+- Other appropriate legal remedies
+
+================================================================================
+CONTACT
+================================================================================
+
+For questions about this license or to request permission for asset use, contact:
+fuyingx0@gmail.com
+
+================================================================================
+
+By using, modifying, or distributing this code, you agree to comply with the terms of this license.

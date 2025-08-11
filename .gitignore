@@ -1,0 +1,54 @@
+# Build artifacts
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE files
+*.dev
+*.layout
+*.pro
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vscode/
+.idea/
+
+# OS files
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# SDL2 libraries (these are large and platform-specific)
+SDL2.dll
+SDL2_image.dll
+SDL2_mixer.dll
+SDL2_ttf.dll
+SDL_bgi.dll
+zlib1.dll
+libwebp-7.dll
+libmpg123-0.dll
+libtiff-5.dll
+libvorbis-0.dll
+libjpeg-9.dll
+libmodplug-1.dll
+libopus-0.dll
+libopusfile-0.dll
+libpng16-16.dll
+libvorbisfile-3.dll
+libogg-0.dll
+libFLAC-8.dll
+libfreetype-6.dll
+
+# SDL2 source directories (these are large and can be downloaded separately)
+SDL2-2.0.18/
+SDL2_image-2.0.5/
+SDL2_mixer-2.0.4/
+SDL2_ttf-2.0.15/
+SDL_bgi-2.5.0/
